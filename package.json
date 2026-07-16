@@ -1,0 +1,29 @@
+{
+  "name": "peidian-review-staging",
+  "private": true,
+  "version": "1.0.0-staging.0",
+  "type": "module",
+  "scripts": {
+    "dev": "bash ./start-dev.sh",
+    "dev:web": "vite --host 127.0.0.1 --port 5174",
+    "dev:api": "node server.cjs",
+    "start": "node server.cjs",
+    "build": "vite build",
+    "preview": "vite preview",
+    "verify": "node scripts/verify-source.cjs",
+    "upload:r2": "node scripts/upload-r2.cjs"
+  },
+  "engines": {
+    "node": ">=22"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "vue": "^3.5.32",
+    "xlsx": "https://cdn.sheetjs.com/xlsx-0.20.3/xlsx-0.20.3.tgz"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^6.0.6",
+    "vite": "^8.1.4"
+  }
+}
